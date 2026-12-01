@@ -2,6 +2,9 @@
 """make.fun bounty entry: One-Line Language Roast.
 
 Writes one line (135 characters, English) to /output/entry.txt.
+
+Revised after first submission review: entry line unchanged.
+Second revision: output re-verified locally, entry line unchanged.
 Bounty: https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500
 """
 
